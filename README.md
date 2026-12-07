@@ -23,3 +23,11 @@ w formie fiszek Pytanie - Odpowiedź. Można je zaimportować do programu Anki i
 
 [Program Anki](apps.ankiweb.net)
 
+## Problem Krakowskiego Smogu
+
+Koncepcja w jaki sposób można spróbować wykorzystać nadprodukcję energii elektrycznej latem
+do ogrzewania domów zimą.
+
+[PKS.pdf](./source/pks.pdf)
+
+[źródło](./source/pks.typ)
