@@ -31,3 +31,13 @@ do ogrzewania domów zimą.
 [PKS.pdf](./source/pks.pdf)
 
 [źródło](./source/pks.typ)
+
+## Intuicyjna notacja muzyczna
+
+Sposób zapisu muzyki, gdzie w przeciwieństwie do pięciolinii stosujemy dwu-trzy linię,
+w której każda linia odpowiada czarnym klawiszom pianina. Dzięki temu nie trzeba się zastanawiać,
+który klawisz odpowiada danej nucie na kartce, bo to widać gołym okiem.
+
+[23linia.pdf](./source/23linia.pdf)
+
+
