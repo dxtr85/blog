@@ -40,4 +40,6 @@ który klawisz odpowiada danej nucie na kartce, bo to widać gołym okiem.
 
 [23linia.pdf](./source/23linia.pdf)
 
+## [Jak zostać komputerowym czarodziejem](./source/jakzostac.md)
 
+## [Sformatowany tekst - definicja](./source/formtext.md)
